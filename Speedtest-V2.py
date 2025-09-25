@@ -1,3 +1,4 @@
+#Version #2; This was optimized to use lists
 # A simple speed test for the python interpretor
 
 # Prerequitsites

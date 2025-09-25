@@ -1,3 +1,4 @@
+#Version #1; this is the first and unoptimized version 
 # A simple speed test for the python interpretor
 
 # Prerequitsites
