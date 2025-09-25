@@ -1,0 +1,1 @@
+This is a collection of programs that are meant to test the speed of different languages compared to each other.  The program simply counts to a specific number and times itself.  I made this to compare against Scratch (scratch.mit.edu) which is why I had to make a version 2.
